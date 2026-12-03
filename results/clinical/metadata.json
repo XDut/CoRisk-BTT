@@ -1,0 +1,49 @@
+{
+  "raw_n": 13031,
+  "raw_labels": {
+    "Normal": 11783,
+    "Beta Thalassaemia carrier": 562,
+    "HbE carrier": 546,
+    "HbS carrier": 51,
+    "HbD carrier": 25,
+    "HbE disease": 20,
+    "HbE-Beta Thalassaemia": 19,
+    "Beta Thalassaemia major": 13,
+    "Beta trait with high foetal haemoglobin": 6,
+    "HbS-Beta Thalassaemia": 2,
+    "HPFH trait": 2,
+    "HbD disease": 1,
+    "Delta beta carrier": 1
+  },
+  "primary_n": 12967,
+  "primary_btt": 562,
+  "excluded_other_labels": 64,
+  "flagged_n": 10,
+  "flagged_btt": 3,
+  "duplicates_cbc": 8,
+  "duplicates_cbc_label": 7,
+  "sha256": "51a5729c9864a5292c134fb911e199d628fb4812e19367c8cc503363b009daee",
+  "features": [
+    "RBC",
+    "HB",
+    "MCV",
+    "MCH",
+    "MCHC",
+    "RDWcv"
+  ],
+  "alpha": 0.05,
+  "delta": 0.05,
+  "seeds": [
+    2026,
+    2027,
+    2028,
+    2029,
+    2030
+  ],
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "sklearn": "1.8.0",
+  "xgboost": "3.1.3"
+}

@@ -1,0 +1,7 @@
+primary 2026 {'scenario': 'primary', 'seed': 2026, 'train_n': 6485, 'train_btt': 281, 'train_mcv80_btt': 11, 'cal_n': 3889, 'cal_btt': 168, 'cal_mcv80_btt': 5, 'test_n': 2593, 'test_btt': 113, 'test_mcv80_btt': 4}
+primary 2027 {'scenario': 'primary', 'seed': 2027, 'train_n': 6485, 'train_btt': 282, 'train_mcv80_btt': 12, 'cal_n': 3890, 'cal_btt': 168, 'cal_mcv80_btt': 4, 'test_n': 2592, 'test_btt': 112, 'test_mcv80_btt': 4}
+primary 2028 {'scenario': 'primary', 'seed': 2028, 'train_n': 6485, 'train_btt': 281, 'train_mcv80_btt': 11, 'cal_n': 3889, 'cal_btt': 168, 'cal_mcv80_btt': 4, 'test_n': 2593, 'test_btt': 113, 'test_mcv80_btt': 5}
+primary 2029 {'scenario': 'primary', 'seed': 2029, 'train_n': 6485, 'train_btt': 282, 'train_mcv80_btt': 9, 'cal_n': 3889, 'cal_btt': 168, 'cal_mcv80_btt': 6, 'test_n': 2593, 'test_btt': 112, 'test_mcv80_btt': 5}
+primary 2030 {'scenario': 'primary', 'seed': 2030, 'train_n': 6485, 'train_btt': 281, 'train_mcv80_btt': 12, 'cal_n': 3890, 'cal_btt': 169, 'cal_mcv80_btt': 5, 'test_n': 2592, 'test_btt': 112, 'test_mcv80_btt': 3}
+quality_sensitivity 2026 {'scenario': 'quality_sensitivity', 'seed': 2026, 'train_n': 6480, 'train_btt': 279, 'train_mcv80_btt': 10, 'cal_n': 3887, 'cal_btt': 168, 'cal_mcv80_btt': 8, 'test_n': 2590, 'test_btt': 112, 'test_mcv80_btt': 2}
+Done

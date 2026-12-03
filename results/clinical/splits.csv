@@ -1,0 +1,7 @@
+scenario,seed,train_n,train_btt,train_mcv80_btt,cal_n,cal_btt,cal_mcv80_btt,test_n,test_btt,test_mcv80_btt
+primary,2026,6485,281,11,3889,168,5,2593,113,4
+primary,2027,6485,282,12,3890,168,4,2592,112,4
+primary,2028,6485,281,11,3889,168,4,2593,113,5
+primary,2029,6485,282,9,3889,168,6,2593,112,5
+primary,2030,6485,281,12,3890,169,5,2592,112,3
+quality_sensitivity,2026,6480,279,10,3887,168,8,2590,112,2

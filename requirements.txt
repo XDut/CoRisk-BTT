@@ -1,0 +1,10 @@
+# Versions used for the reported results (see results/clinical/metadata.json).
+# Exact pins matter: newer scikit-learn / xgboost releases change the
+# synthetic-experiment numbers.
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.8.0
+xgboost==3.1.3
+# Only needed for CoRisk_BTT_figure_source.py (figure regeneration):
+matplotlib

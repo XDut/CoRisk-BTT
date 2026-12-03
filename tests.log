@@ -1,0 +1,10 @@
+test_largest_rank (test_core.CoreTests.test_largest_rank) ... ok
+test_minimum (test_core.CoreTests.test_minimum) ... ok
+test_pilot (test_core.CoreTests.test_pilot) ... ok
+test_score (test_core.CoreTests.test_score) ... ok
+test_ties_and_fallback (test_core.CoreTests.test_ties_and_fallback) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.005s
+
+OK
