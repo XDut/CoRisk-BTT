@@ -1,6 +1,6 @@
 # CoRisk-BTT
 
-Code and aggregate results accompanying the manuscript *"CoRisk-BTT: Coexistence-Adaptive Risk-Controlled Machine Learning for Beta-Thalassemia Trait Screening"* (Aryan Dutta).
+Code for the manuscript *"CoRisk-BTT: Coexistence-Adaptive Risk-Controlled Machine Learning for Beta-Thalassemia Trait Screening"*, by Aryan Dutta (Independent Researcher).
 
 **Research prototype only; not for clinical use.** The four-state coexistence-aware method is evaluated on synthetic complete blood count (CBC) data. The public clinical screening dataset has no iron-deficiency reference labels, so it supports only a binary carrier-risk calibration experiment. This is a retrospective analysis of recorded diagnoses, not clinical validation of the full algorithm.
 
@@ -25,7 +25,7 @@ Results were produced with Python 3.13.5 and the exact package versions in `requ
 python -m pip install -r requirements.txt
 ```
 
-Use the pinned versions: the synthetic results reproduce to floating-point precision with them, but newer scikit-learn/xgboost releases change the numbers.
+Synthetic results reproduced to floating-point precision with pinned versions, but newer scikit-learn/xgboost releases change the numbers.
 
 ## Reproduce
 
@@ -47,15 +47,15 @@ python core.py
 python CoRisk_BTT_figure_source.py
 ```
 
-## Clinical data (not included)
+## Clinical data (not included in repo)
 
-No patient-level records or trained clinical models are distributed here. Obtain the dataset yourself from its source, subject to its own terms:
+No patient-level records or trained clinical models are distributed here. The dataset is available from Kaggle:
 
 https://www.kaggle.com/datasets/abhraghoshcmc/hplc-based-thalassemia-screening-data
 
-The analysed file was `HPLC data_4129.csv` (13,031 records; 12,967 eligible after restricting to five diagnosis categories). Check your copy against the SHA-256 in `results/clinical/metadata.json`. Do not commit the CSV to this repository.
+The analysed file was `HPLC data_4129.csv` (13,031 records; 12,967 eligible after restricting to five diagnosis categories). The SHA-256 checksum for the analysed file is provided in `results/clinical/metadata.json`.
 
-## What the clinical script does
+## Clinical.py
 
 `clinical.py` uses only six CBC inputs (RBC, HB, MCV, MCH, MCHC, RDWcv). It normalizes diagnosis whitespace, restricts to five explicit diagnosis categories, groups exact duplicate CBC vectors, runs five overlapping 50/30/20 train/calibration/test splits (seeds 2026-2030), compares matched-risk baselines, and runs a separate quality-sensitivity split. There is no confirmed unique patient identifier, so the grouped split cannot guarantee unique patients. The 5% false-negative risk and 95% confidence targets are exploratory design choices, not clinical recommendations, and the guarantees are conditional on stated assumptions. The MCV-subgroup audit deliberately shows the fallback when calibration support is insufficient; MCV is not used as an iron-deficiency diagnosis.
 
