@@ -1,6 +1,6 @@
 # CoRisk-BTT
 
-Code for the manuscript *"CoRisk-BTT: Coexistence-Adaptive Risk-Controlled Machine Learning for Beta-Thalassemia Trait Screening"*, by Aryan Dutta (Independent Researcher).
+Code for the manuscript *"CoRisk-BTT: Coexistence-Adaptive Risk-Controlled Machine Learning for Beta-Thalassemia Trait Screening"*.
 
 **Research prototype only; not for clinical use.** The four-state coexistence-aware method is evaluated on synthetic complete blood count (CBC) data. The public clinical screening dataset has no iron-deficiency reference labels, so it supports only a binary carrier-risk calibration experiment. This is a retrospective analysis of recorded diagnoses, not clinical validation of the full algorithm.
 
